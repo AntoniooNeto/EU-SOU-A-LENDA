@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ic25ir2qro60" path="res://assets/Blood Monster_A/Blood Monster_A_Walk.png" id="2_4er16"]
 [ext_resource type="Texture2D" uid="uid://bmuate6tjk5x" path="res://assets/Blood Monster_A/Blood Monster_A_Attack01.png" id="3_ui621"]
 [ext_resource type="Texture2D" uid="uid://duwgfj11af45u" path="res://assets/Blood Monster_A/Blood Monster_A_Idle.png" id="4_adsyq"]
+[ext_resource type="Texture2D" uid="uid://bhaly5dr0p30f" path="res://assets/Blood Monster_A/Blood Monster_A_Death.png" id="4_ui621"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jc2kt"]
 atlas = ExtResource("2_4er16")
@@ -68,6 +69,22 @@ region = Rect2(600, 0, 100, 100)
 [sub_resource type="AtlasTexture" id="AtlasTexture_dxxnm"]
 atlas = ExtResource("3_ui621")
 region = Rect2(700, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adsyq"]
+atlas = ExtResource("4_ui621")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kuuy8"]
+atlas = ExtResource("4_ui621")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33qx5"]
+atlas = ExtResource("4_ui621")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_riq1j"]
+atlas = ExtResource("4_ui621")
+region = Rect2(300, 0, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6w2ck"]
 atlas = ExtResource("4_adsyq")
@@ -155,6 +172,23 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_adsyq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kuuy8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33qx5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_riq1j")
+}],
+"loop": false,
+"name": &"morte",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_6w2ck")
 }, {
 "duration": 1.0,
@@ -188,7 +222,7 @@ script = ExtResource("1_61lki")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1833383290]
 sprite_frames = SubResource("SpriteFrames_kuuy8")
-animation = &"ataque"
+animation = &"morte"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1436166434]
 position = Vector2(1.5, -0.75)

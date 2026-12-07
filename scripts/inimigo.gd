@@ -3,19 +3,39 @@ extends CharacterBody2D
 @export var velocidade: float = 80.0
 @export var dano: int = 10
 @export var intervalo_ataque: float = 1.0
+@export var vida_maxima: int = 30
 
 @onready var area_ataque: Area2D = $AreaAtaque
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
+@onready var colisao: CollisionShape2D = $CollisionShape2D
 
 var alvo: Node2D = null
 var tempo_ataque: float = 0.0
 var atacando: bool = false
+var vida: int
+var morto: bool = false
 
 func _ready() -> void:
+	vida = vida_maxima
 	add_to_group("inimigos")
 	alvo = get_tree().get_first_node_in_group("jogador")
 	anim.animation_finished.connect(_on_animacao_terminou)
+
+func receber_dano(valor: int) -> void:
+	if morto:
+		return
+	vida -= valor
+	if vida <= 0:
+		morrer()
  
+func morrer() -> void:
+	morto = true
+	atacando = false
+	velocity = Vector2.ZERO
+	remove_from_group("inimigos")
+	colisao.set_deferred("disabled", true)
+	anim.play("morte")
+
 func tentar_atacar() -> void:
 	if tempo_ataque > 0:
 		return
@@ -29,8 +49,13 @@ func tentar_atacar() -> void:
 func _on_animacao_terminou() -> void:
 	if anim.animation == "ataque":
 		atacando = false
-		
+	elif anim.animation == "morte":
+		queue_free()
+			
 func _physics_process(delta: float) -> void:
+	if morto:
+		return
+		
 	if alvo == null or not is_instance_valid(alvo):
 		velocity = Vector2.ZERO
 		if not atacando:

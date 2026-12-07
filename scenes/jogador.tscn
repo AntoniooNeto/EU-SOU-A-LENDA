@@ -88,6 +88,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jl1eh"]
+size = Vector2(14, 14)
+
 [node name="Jogador" type="CharacterBody2D" unique_id=84782497 groups=["jogador"]]
 position = Vector2(33, 33)
 motion_mode = 1
@@ -107,3 +110,9 @@ scale = Vector2(0.7395833, 0.7421875)
 sprite_frames = SubResource("SpriteFrames_hw1g5")
 animation = &"parado_cima"
 speed_scale = 2.0
+
+[node name="AreaAtaque" type="Area2D" parent="." unique_id=708028968]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=115355966]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_jl1eh")
