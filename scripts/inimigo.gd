@@ -8,6 +8,7 @@ extends CharacterBody2D
 @onready var area_ataque: Area2D = $AreaAtaque
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var colisao: CollisionShape2D = $CollisionShape2D
+@onready var barra_vida: ProgressBar = $BarraVida
 
 var alvo: Node2D = null
 var tempo_ataque: float = 0.0
@@ -17,6 +18,8 @@ var morto: bool = false
 
 func _ready() -> void:
 	vida = vida_maxima
+	barra_vida.max_value = vida_maxima
+	barra_vida.value = vida
 	add_to_group("inimigos")
 	alvo = get_tree().get_first_node_in_group("jogador")
 	anim.animation_finished.connect(_on_animacao_terminou)
@@ -25,6 +28,7 @@ func receber_dano(valor: int) -> void:
 	if morto:
 		return
 	vida -= valor
+	barra_vida.value = vida
 	if vida <= 0:
 		morrer()
  
@@ -32,9 +36,15 @@ func morrer() -> void:
 	morto = true
 	atacando = false
 	velocity = Vector2.ZERO
+	barra_vida.value = vida
 	remove_from_group("inimigos")
 	colisao.set_deferred("disabled", true)
-	anim.play("morte")
+	if anim.sprite_frames.has_animation("morte"):
+		anim.sprite_frames.set_animation_loop("morte", false)
+		anim.play("morte")
+		await anim.animation_finished
+		
+	queue_free()
 
 func tentar_atacar() -> void:
 	if tempo_ataque > 0:
@@ -49,8 +59,6 @@ func tentar_atacar() -> void:
 func _on_animacao_terminou() -> void:
 	if anim.animation == "ataque":
 		atacando = false
-	elif anim.animation == "morte":
-		queue_free()
 			
 func _physics_process(delta: float) -> void:
 	if morto:

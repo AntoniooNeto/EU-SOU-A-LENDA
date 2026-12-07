@@ -217,6 +217,9 @@ size = Vector2(21, 18.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_21tsg"]
 size = Vector2(26, 23)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ui621"]
+bg_color = Color(0.96862745, 0.9882353, 0.2627451, 0.972549)
+
 [node name="inimigo" type="CharacterBody2D" unique_id=930164639]
 script = ExtResource("1_61lki")
 
@@ -233,3 +236,13 @@ shape = SubResource("RectangleShape2D_61lki")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=378665551]
 position = Vector2(2, 0)
 shape = SubResource("RectangleShape2D_21tsg")
+
+[node name="BarraVida" type="ProgressBar" parent="." unique_id=1372974958]
+offset_left = -11.0
+offset_top = -14.0
+offset_right = -7.0
+offset_bottom = 13.0
+rotation = -1.5707964
+theme_override_styles/fill = SubResource("StyleBoxFlat_ui621")
+fill_mode = 2
+show_percentage = false
