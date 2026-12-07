@@ -23,6 +23,7 @@
 [ext_resource type="Script" uid="uid://dwtwlvf7lvfjm" path="res://scripts/spawner.gd" id="21_e6vnd"]
 [ext_resource type="PackedScene" uid="uid://cgc30y24d7sa6" path="res://scenes/hud.tscn" id="21_g6hv0"]
 [ext_resource type="PackedScene" uid="uid://bl0bntis1e06j" path="res://scenes/inimigo.tscn" id="22_2jrhv"]
+[ext_resource type="Script" uid="uid://cavqaa8n4ahx5" path="res://scripts/ciclo_dia_noite.gd" id="24_y4lqn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m7g0u"]
 texture = ExtResource("1_jaeu2")
@@ -136,3 +137,6 @@ tile_set = SubResource("TileSet_w7nu4")
 script = ExtResource("21_e6vnd")
 cena_inimigo = ExtResource("22_2jrhv")
 area_max = Vector2(500, 300)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=660848036]
+script = ExtResource("24_y4lqn")

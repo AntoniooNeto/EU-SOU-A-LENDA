@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://cgc30y24d7sa6"]
 
 [ext_resource type="Script" uid="uid://ck026ka6fnkc1" path="res://scenes/hud.gd" id="1_ahhtf"]
+[ext_resource type="Texture2D" uid="uid://cw4gbdk8jt68v" path="res://assets/Ambientação Tileset/Organized separated sprites/Inventory interface/HEALTH_KIT_SLOT.png" id="2_5ysmq"]
+[ext_resource type="Texture2D" uid="uid://brcooymsdg7gc" path="res://assets/Ambientação Tileset/Organized separated sprites/Inventory interface/USING_SLOT.png" id="3_6fi6k"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ahhtf"]
 bg_color = Color(0, 0.8509804, 0.30588236, 1)
 
 [node name="HUD" type="CanvasLayer" unique_id=189580185]
+layer = 2
 script = ExtResource("1_ahhtf")
 
 [node name="BarraVida" type="ProgressBar" parent="." unique_id=2139115310]
@@ -17,3 +20,13 @@ rotation = -1.5699422
 theme_override_styles/fill = SubResource("StyleBoxFlat_ahhtf")
 fill_mode = 2
 show_percentage = false
+
+[node name="HealthKitSlot" type="Sprite2D" parent="." unique_id=1353491082]
+position = Vector2(66, 131)
+scale = Vector2(2.5625, 2.590909)
+texture = ExtResource("2_5ysmq")
+
+[node name="UsingSlot" type="Sprite2D" parent="." unique_id=875220791]
+position = Vector2(155.00002, 130)
+scale = Vector2(2.203125, 2.1363637)
+texture = ExtResource("3_6fi6k")

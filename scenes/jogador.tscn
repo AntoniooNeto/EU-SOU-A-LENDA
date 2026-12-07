@@ -91,6 +91,17 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jl1eh"]
 size = Vector2(14, 14)
 
+[sub_resource type="Gradient" id="Gradient_jl1eh"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vvn6l"]
+gradient = SubResource("Gradient_jl1eh")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
 [node name="Jogador" type="CharacterBody2D" unique_id=84782497 groups=["jogador"]]
 position = Vector2(33, 33)
 motion_mode = 1
@@ -116,3 +127,7 @@ speed_scale = 2.0
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=115355966]
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_jl1eh")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=726955565]
+energy = 0.0
+texture = SubResource("GradientTexture2D_vvn6l")
