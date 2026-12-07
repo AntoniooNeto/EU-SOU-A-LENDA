@@ -4,15 +4,21 @@
 [ext_resource type="Texture2D" uid="uid://dxtbroccdwue0" path="res://icon.svg" id="2_g1ob3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qcln2"]
-size = Vector2(118, 119)
+size = Vector2(28, 27)
 
 [node name="Jogador" type="CharacterBody2D" unique_id=84782497]
 motion_mode = 1
 script = ExtResource("1_uahlj")
+velocidade = 100.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=797259432]
+position = Vector2(-1.9073486e-06, -1.0000038)
+scale = Vector2(0.24999999, 0.23046874)
 texture = ExtResource("2_g1ob3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1601543047]
-position = Vector2(1, 0.5)
+position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_qcln2")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=834343330]
+zoom = Vector2(2, 2)
