@@ -21,8 +21,8 @@
 [ext_resource type="Texture2D" uid="uid://rju3qt0fp2t5" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0032_Capa-33.png" id="18_3y8jo"]
 [ext_resource type="Texture2D" uid="uid://b6kx8it73a2es" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0034_Capa-35.png" id="19_gdkw2"]
 [ext_resource type="Script" uid="uid://dwtwlvf7lvfjm" path="res://scripts/spawner.gd" id="21_e6vnd"]
+[ext_resource type="PackedScene" uid="uid://cgc30y24d7sa6" path="res://scenes/hud.tscn" id="21_g6hv0"]
 [ext_resource type="PackedScene" uid="uid://bl0bntis1e06j" path="res://scenes/inimigo.tscn" id="22_2jrhv"]
-[ext_resource type="Texture2D" uid="uid://cfx3ls8kqvht5" path="res://assets/Ambientação Tileset/Organized separated sprites/Gas Station/Zombie-Tileset---_0225_Capa-226.png" id="23_g6hv0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m7g0u"]
 texture = ExtResource("1_jaeu2")
@@ -122,9 +122,6 @@ sources/17 = SubResource("TileSetAtlasSource_m5drr")
 sources/18 = SubResource("TileSetAtlasSource_qbv70")
 sources/19 = SubResource("TileSetAtlasSource_5ytme")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_y4lqn"]
-size = Vector2(87.185196, 48.81356)
-
 [node name="Mundo" type="Node2D" unique_id=947001148]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=493206452]
@@ -133,17 +130,9 @@ tile_set = SubResource("TileSet_w7nu4")
 
 [node name="Jogador" parent="." unique_id=84782497 instance=ExtResource("6_06eai")]
 
+[node name="HUD" parent="Jogador" unique_id=189580185 instance=ExtResource("21_g6hv0")]
+
 [node name="Spawner" type="Node2D" parent="." unique_id=762811009 groups=["jogador"]]
 script = ExtResource("21_e6vnd")
 cena_inimigo = ExtResource("22_2jrhv")
 area_max = Vector2(500, 300)
-
-[node name="ZombieTileset0225Capa226" type="Sprite2D" parent="." unique_id=1114815526]
-position = Vector2(95, -91)
-scale = Vector2(1.2272727, 1.3111111)
-texture = ExtResource("23_g6hv0")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ZombieTileset0225Capa226" unique_id=211990961]
-position = Vector2(-4.481491, 19.83051)
-scale = Vector2(0.9999998, 0.9999998)
-shape = SubResource("RectangleShape2D_y4lqn")

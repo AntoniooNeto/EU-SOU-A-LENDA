@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cgc30y24d7sa6"]
+
+[ext_resource type="Script" uid="uid://ck026ka6fnkc1" path="res://scenes/hud.gd" id="1_ahhtf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ahhtf"]
+bg_color = Color(0, 0.8509804, 0.30588236, 1)
+
+[node name="HUD" type="CanvasLayer" unique_id=189580185]
+script = ExtResource("1_ahhtf")
+
+[node name="BarraVida" type="ProgressBar" parent="." unique_id=2139115310]
+offset_left = 27.000004
+offset_top = 86.0
+offset_right = 82.78934
+offset_bottom = 368.2569
+rotation = -1.5699422
+theme_override_styles/fill = SubResource("StyleBoxFlat_ahhtf")
+fill_mode = 2
+show_percentage = false

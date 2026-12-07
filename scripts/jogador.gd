@@ -8,13 +8,17 @@ extends CharacterBody2D
 @onready var area_ataque: Area2D = $AreaAtaque
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 
+
+signal vida_alterada(nova_vida: int, vida_max: int)
 var pode_atacar: bool = true
 var ultima_direcao:String = "baixo"
 var vida: int = 100
 
+
 func receber_dano(valor: int) -> void:
 	vida -= valor
-	print("Vida: ", vida)
+	vida = clamp(vida, 0, vida_maxima)
+	vida_alterada.emit(vida, vida_maxima)
 	if vida <= 0:
 		get_tree().reload_current_scene()
 
