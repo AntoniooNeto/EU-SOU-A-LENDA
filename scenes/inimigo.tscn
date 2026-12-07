@@ -225,7 +225,7 @@ script = ExtResource("1_61lki")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1833383290]
 sprite_frames = SubResource("SpriteFrames_kuuy8")
-animation = &"morte"
+animation = &"ataque"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1436166434]
 position = Vector2(1.5, -0.75)

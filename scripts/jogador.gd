@@ -13,8 +13,13 @@ signal vida_alterada(nova_vida: int, vida_max: int)
 var pode_atacar: bool = true
 var ultima_direcao:String = "baixo"
 var vida: int = 100
+var atacando: bool = false
 
-
+func _ready() -> void:
+	vida = vida_maxima
+	add_to_group("jogador")
+	anim.animation_finished.connect(_on_animacao_terminou)
+	
 func receber_dano(valor: int) -> void:
 	vida -= valor
 	vida = clamp(vida, 0, vida_maxima)
@@ -23,6 +28,9 @@ func receber_dano(valor: int) -> void:
 		get_tree().reload_current_scene()
 
 func movimento() -> void:
+	if atacando:
+		velocity = Vector2.ZERO
+		return
 	var direcao = Input.get_vector("esquerda", "direita", "cima", "baixo")
 	velocity =  direcao * velocidade
 	
@@ -31,15 +39,24 @@ func resetar() -> void:
 		position = Vector2(50, 50)
 		
 func atacar() -> void:
+	print("Apertou atacar! Direção: ", ultima_direcao)
 	pode_atacar = false
+	atacando = true
+	anim.play("atacando_" + ultima_direcao)
 	for corpo in area_ataque.get_overlapping_bodies():
 		if corpo.is_in_group("inimigos") and corpo.has_method("receber_dano"):
 			corpo.receber_dano(dano_ataque)
 			
 	await get_tree().create_timer(cooldown_ataque).timeout
-	pode_atacar = true		
+	pode_atacar = true
+	
+func _on_animacao_terminou() -> void:
+	if anim.animation.begins_with("atacando_"):
+		atacando = false			
 		
 func atualizar_animacao() -> void:
+	if atacando:
+		return
 	if velocity == Vector2.ZERO:
 		anim.play("parado_lado")
 		return
