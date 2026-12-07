@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://b3j2f72ny3fjj"]
+
+[ext_resource type="Script" uid="uid://cc1wg11wirxyg" path="res://scripts/menu_pause.gd" id="1_0o444"]
+
+[node name="MenuPause" type="CanvasLayer" unique_id=2040683476]
+process_mode = 3
+layer = 7
+script = ExtResource("1_0o444")
+
+[node name="Fundo" type="Control" parent="." unique_id=922527198]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Fundo" unique_id=1499892510]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 651.0
+color = Color(0, 0, 0, 0.54901963)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Fundo/ColorRect" unique_id=168220270]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Fundo/ColorRect" unique_id=1142111080]
+layout_mode = 0
+offset_left = 451.0
+offset_top = 25.0
+offset_right = 573.0
+offset_bottom = 60.490177
+scale = Vector2(1.8757789, 1.8878461)
+text = "JOGO PAUSADO"
+
+[node name="BotaoVoltar" type="Button" parent="Fundo/ColorRect" unique_id=1084967511]
+layout_mode = 0
+offset_left = 484.0
+offset_top = 210.0
+offset_right = 647.0
+offset_bottom = 285.0
+text = "VOLTAR"
+
+[node name="BotaoSair" type="Button" parent="Fundo/ColorRect" unique_id=685053779]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 296.0
+offset_right = 647.0
+offset_bottom = 379.0
+text = "SAIR DO JOGO"

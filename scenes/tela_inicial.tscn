@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://df8r8d0dbgri8"]
 
+[ext_resource type="Script" uid="uid://ds5pkc2c1gwdn" path="res://scripts/tela_inicial.gd" id="1_hkbxb"]
+
 [node name="TelaInicial" type="Control" unique_id=586928540]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
+offset_left = -2.0
+offset_right = 38.0
 offset_bottom = 40.0
+script = ExtResource("1_hkbxb")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=281026463]
 layout_mode = 1

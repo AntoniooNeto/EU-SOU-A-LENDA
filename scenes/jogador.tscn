@@ -567,7 +567,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jl1eh"]
-size = Vector2(14, 14)
+size = Vector2(25, 31)
 
 [sub_resource type="Gradient" id="Gradient_jl1eh"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -592,6 +592,10 @@ shape = SubResource("RectangleShape2D_qcln2")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=834343330]
 zoom = Vector2(2, 2)
+limit_left = -480
+limit_top = -320
+limit_right = 480
+limit_bottom = 320
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1157999238]
 position = Vector2(0, 1)
@@ -603,7 +607,7 @@ speed_scale = 2.0
 [node name="AreaAtaque" type="Area2D" parent="." unique_id=708028968]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=115355966]
-position = Vector2(0, 1)
+position = Vector2(1.5, 3.5)
 shape = SubResource("RectangleShape2D_jl1eh")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=726955565]
