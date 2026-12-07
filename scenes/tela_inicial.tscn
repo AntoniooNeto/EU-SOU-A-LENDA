@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://df8r8d0dbgri8"]
+
+[node name="TelaInicial" type="Control" unique_id=586928540]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=281026463]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0000153
+offset_top = 12.000015
+offset_right = 3.0000153
+offset_bottom = 12.000015
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(28.71835, 15.740133)
+color = Color(0, 0, 0, 0.49019608)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2005276042]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = 156.0
+offset_right = 1132.0
+offset_bottom = 258.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=887474540]
+layout_mode = 2
+text = "EU SOU A LENDA
+
+"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1166175796]
+layout_mode = 2
+text = "Sobreviva às hordas e ao cair da noite! Use WASD ou Setas para mover, 
+ESPAÇO para atacar e ESC para pausar. 
+Colete kits médicos pelo mapa para recuperar vida."
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=516890240]
+layout_mode = 0
+offset_left = 526.00006
+offset_top = 388.0
+offset_right = 584.00006
+offset_bottom = 419.0
+scale = Vector2(1.7978543, 1.7417606)
+text = "JOGAR"
