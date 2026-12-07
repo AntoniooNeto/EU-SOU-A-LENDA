@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://br5g7tcvauivd"]
+
+[ext_resource type="Script" uid="uid://cst52f2khe3a0" path="res://scripts/kitmedico.gd" id="1_brg66"]
+[ext_resource type="Texture2D" uid="uid://cw4gbdk8jt68v" path="res://assets/Ambientação Tileset/Organized separated sprites/Inventory interface/HEALTH_KIT_SLOT.png" id="2_tic5v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kxtch"]
+size = Vector2(32, 20)
+
+[node name="Kitmedico" type="Area2D" unique_id=861534900]
+script = ExtResource("1_brg66")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=169173559]
+texture = ExtResource("2_tic5v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=73836210]
+shape = SubResource("RectangleShape2D_kxtch")

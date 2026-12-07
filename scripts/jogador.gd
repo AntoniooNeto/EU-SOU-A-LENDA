@@ -20,6 +20,11 @@ func _ready() -> void:
 	add_to_group("jogador")
 	anim.animation_finished.connect(_on_animacao_terminou)
 	
+func curar(valor: int) -> void:
+	vida += valor
+	vida = clamp(vida, 0, vida_maxima)
+	vida_alterada.emit(vida, vida_maxima)
+	
 func receber_dano(valor: int) -> void:
 	vida -= valor
 	vida = clamp(vida, 0, vida_maxima)

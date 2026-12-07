@@ -37,6 +37,8 @@
 [ext_resource type="Texture2D" uid="uid://ew5p40pbew4a" path="res://assets/Ambientação Tileset/Organized separated sprites/Scarecrow/Zombie-Tileset---_0125_Capa-126.png" id="25_3r5yn"]
 [ext_resource type="Texture2D" uid="uid://b8mncay5ylymh" path="res://assets/Ambientação Tileset/Organized separated sprites/Drivable Car with 8 Directions/Zombie-Tileset---_0168_Capa-169.png" id="25_wf7jv"]
 [ext_resource type="Texture2D" uid="uid://hw7invya7xwl" path="res://assets/Ambientação Tileset/Organized separated sprites/Drivable Car with 8 Directions/Zombie-Tileset---_0169_Capa-170.png" id="26_lbjxv"]
+[ext_resource type="Script" uid="uid://csvbib2178ffh" path="res://scripts/spawner_kits.gd" id="38_nudmr"]
+[ext_resource type="PackedScene" uid="uid://br5g7tcvauivd" path="res://scenes/kitmedico.tscn" id="39_gd61c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rp5jm"]
 texture = ExtResource("1_nudmr")
@@ -207,7 +209,7 @@ area_max = Vector2(500, 300)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=660848036]
 script = ExtResource("24_y4lqn")
-duracao_dia = 5.0
+duracao_dia = 150.0
 
 [node name="Carro" type="StaticBody2D" parent="." unique_id=656078208]
 position = Vector2(-90, 49)
@@ -251,3 +253,9 @@ texture = ExtResource("23_g6hv0")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Posto" unique_id=726378855]
 position = Vector2(90, -82.5)
 shape = SubResource("RectangleShape2D_np3xf")
+
+[node name="SpawnerKits" type="Node2D" parent="." unique_id=1299711948]
+script = ExtResource("38_nudmr")
+cena_kit = ExtResource("39_gd61c")
+max_kits_no_mapa = 8
+area_max = Vector2(300, 300)
