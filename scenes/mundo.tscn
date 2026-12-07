@@ -20,6 +20,8 @@
 [ext_resource type="Texture2D" uid="uid://4myld4t4pa2o" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0031_Capa-32.png" id="17_rcwxx"]
 [ext_resource type="Texture2D" uid="uid://rju3qt0fp2t5" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0032_Capa-33.png" id="18_3y8jo"]
 [ext_resource type="Texture2D" uid="uid://b6kx8it73a2es" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0034_Capa-35.png" id="19_gdkw2"]
+[ext_resource type="Script" uid="uid://dwtwlvf7lvfjm" path="res://scripts/spawner.gd" id="21_e6vnd"]
+[ext_resource type="PackedScene" uid="uid://bl0bntis1e06j" path="res://scenes/inimigo.tscn" id="22_2jrhv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m7g0u"]
 texture = ExtResource("1_jaeu2")
@@ -126,3 +128,8 @@ tile_map_data = PackedByteArray("AAABAAMAAQAAAAAAAAACAAMAAQAAAAAAAAADAAMAAQAAAAA
 tile_set = SubResource("TileSet_w7nu4")
 
 [node name="Jogador" parent="." unique_id=84782497 instance=ExtResource("6_06eai")]
+
+[node name="Spawner" type="Node2D" parent="." unique_id=762811009 groups=["jogador"]]
+script = ExtResource("21_e6vnd")
+cena_inimigo = ExtResource("22_2jrhv")
+area_max = Vector2(500, 300)

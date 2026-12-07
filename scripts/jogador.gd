@@ -18,9 +18,13 @@ func atualizar_animacao() -> void:
 	if velocity == Vector2.ZERO:
 		anim.play("parado_lado")
 		return
-	if velocity.x != 0:
+	if abs(velocity.y) > abs(velocity.x):
+		ultima_direcao = "baixo" if velocity.y > 0 else "cima"
+		anim.flip_h = false
+	else:
+		ultima_direcao = "lado"
 		anim.flip_h = velocity.x > 0
-	anim.play("andar_lado")		
+	anim.play("andar_" + ultima_direcao)
 
 func _physics_process(delta: float) -> void:
 	movimento()

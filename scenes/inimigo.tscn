@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bl0bntis1e06j"]
+
+[ext_resource type="Script" uid="uid://xgplrdceo0pq" path="res://scripts/inimigo.gd" id="1_61lki"]
+[ext_resource type="Texture2D" uid="uid://dxtbroccdwue0" path="res://icon.svg" id="1_pt50e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_61lki"]
+size = Vector2(52, 41)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21tsg"]
+size = Vector2(83, 77)
+
+[node name="inimigo" type="CharacterBody2D" unique_id=930164639]
+script = ExtResource("1_61lki")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1833383290]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1436166434]
+position = Vector2(-2, -2.5)
+shape = SubResource("RectangleShape2D_61lki")
+
+[node name="AreaAtaque" type="Area2D" parent="." unique_id=1141883292]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=378665551]
+position = Vector2(-1.5, -3.5)
+shape = SubResource("RectangleShape2D_21tsg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1643795283]
+visibility_layer = 513
+position = Vector2(-1.0000038, -3)
+scale = Vector2(0.4375, 0.375)
+texture = ExtResource("1_pt50e")
