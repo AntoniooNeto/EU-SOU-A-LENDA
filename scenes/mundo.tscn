@@ -193,11 +193,7 @@ size = Vector2(17, 31)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_np3xf"]
 size = Vector2(106, 67)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_gd61c"]
-size = Vector2(1046, 19)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_m5drr"]
-size = Vector2(33, 682)
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_gd61c"]
 
 [node name="Mundo" type="Node2D" unique_id=947001148]
 
@@ -218,7 +214,8 @@ distancia_minima = 150.0
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=660848036]
 script = ExtResource("24_y4lqn")
-duracao_dia = 150.0
+duracao_dia = 15.0
+duracao_noite = 40.0
 
 [node name="Carro" type="StaticBody2D" parent="." unique_id=656078208]
 position = Vector2(-90, 49)
@@ -266,27 +263,30 @@ shape = SubResource("RectangleShape2D_np3xf")
 [node name="SpawnerKits" type="Node2D" parent="." unique_id=1299711948]
 script = ExtResource("38_nudmr")
 cena_kit = ExtResource("39_gd61c")
-intervalo = 6.0
-max_kits_no_mapa = 8
+intervalo = 5.0
+max_kits_no_mapa = 16
 area_min = Vector2(-480, -320)
 area_max = Vector2(480, 320)
 
 [node name="MenuPause" parent="SpawnerKits" unique_id=2040683476 instance=ExtResource("40_gd61c")]
 
-[node name="Area2D" type="Area2D" parent="." unique_id=161950538]
+[node name="BordasMapa" type="StaticBody2D" parent="." unique_id=411916753]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=343304496]
-position = Vector2(26, -328)
-shape = SubResource("RectangleShape2D_gd61c")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BordasMapa" unique_id=1789862505]
+position = Vector2(0, -320)
+rotation = 3.1415927
+shape = SubResource("WorldBoundaryShape2D_gd61c")
 
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="Area2D" unique_id=2115676020]
-position = Vector2(503, 1)
-shape = SubResource("RectangleShape2D_m5drr")
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BordasMapa" unique_id=999480475]
+position = Vector2(0, 320)
+shape = SubResource("WorldBoundaryShape2D_gd61c")
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="Area2D" unique_id=645001257]
-position = Vector2(-487.5, 11)
-shape = SubResource("RectangleShape2D_m5drr")
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BordasMapa" unique_id=1344659559]
+position = Vector2(-480, 0)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_gd61c")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=400968715]
-position = Vector2(19, 342)
-shape = SubResource("RectangleShape2D_gd61c")
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BordasMapa" unique_id=200954085]
+position = Vector2(480, 0)
+rotation = -1.5707964
+shape = SubResource("WorldBoundaryShape2D_gd61c")
