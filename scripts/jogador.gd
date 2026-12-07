@@ -1,10 +1,17 @@
 extends CharacterBody2D
 
 @export var velocidade: float = 300.0
-
+@export var vida_maxima: int = 100
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 
 var ultima_direcao:String = "baixo"
+var vida: int = 100
+
+func receber_dano(valor: int) -> void:
+	vida -= valor
+	print("Vida: ", vida)
+	if vida <= 0:
+		get_tree().reload_current_scene()
 
 func movimento() -> void:
 	var direcao = Input.get_vector("esquerda", "direita", "cima", "baixo")
@@ -23,7 +30,7 @@ func atualizar_animacao() -> void:
 		anim.flip_h = false
 	else:
 		ultima_direcao = "lado"
-		anim.flip_h = velocity.x > 0
+		anim.flip_h = velocity.x < 0
 	anim.play("andar_" + ultima_direcao)
 
 func _physics_process(delta: float) -> void:
