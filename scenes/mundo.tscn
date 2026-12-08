@@ -1,45 +1,54 @@
 [gd_scene format=4 uid="uid://cssv1tveh240l"]
 
 [ext_resource type="Texture2D" uid="uid://dnconq287o0gb" path="res://assets/Ambientação Tileset/Organized separated sprites/Terrain Variations/Zombie-Tileset---_0077_Capa-78.png" id="1_jaeu2"]
-[ext_resource type="Texture2D" uid="uid://bbsk6g37sycdm" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0081_Capa-82.png" id="1_nudmr"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0081_Capa-82.png" id="1_nudmr"]
 [ext_resource type="Texture2D" uid="uid://b27spg81ptqmv" path="res://assets/Ambientação Tileset/Organized separated sprites/Terrain Variations/Zombie-Tileset---_0078_Capa-79.png" id="2_75jji"]
-[ext_resource type="Texture2D" uid="uid://b0cbl88bk2e4x" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0045_Capa-46.png" id="2_vnytd"]
-[ext_resource type="Texture2D" uid="uid://bstm00h4nqy7d" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0044_Capa-45.png" id="3_e6vnd"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0045_Capa-46.png" id="2_vnytd"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0044_Capa-45.png" id="3_e6vnd"]
 [ext_resource type="Texture2D" uid="uid://b4yj8udc5pao2" path="res://assets/Ambientação Tileset/Organized separated sprites/Terrain Variations/Zombie-Tileset---_0079_Capa-80.png" id="3_kxyy5"]
-[ext_resource type="Texture2D" uid="uid://dsw710vwp43b5" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0046_Capa-47.png" id="4_2jrhv"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0046_Capa-47.png" id="4_2jrhv"]
 [ext_resource type="Texture2D" uid="uid://dxpjhi6mlpww5" path="res://assets/Ambientação Tileset/Organized separated sprites/Terrain Variations/Zombie-Tileset---_0080_Capa-81.png" id="4_6o2rw"]
-[ext_resource type="Texture2D" uid="uid://ducppquwtt77h" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0035_Capa-36.png" id="5_g6hv0"]
-[ext_resource type="Texture2D" uid="uid://cfhwquf5m508t" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0029_Capa-30.png" id="5_wd5o3"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0035_Capa-36.png" id="5_g6hv0"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0029_Capa-30.png" id="5_wd5o3"]
 [ext_resource type="PackedScene" uid="uid://hj32mfr7jg4a" path="res://scenes/jogador.tscn" id="6_06eai"]
-[ext_resource type="Texture2D" uid="uid://d2287qbor5ja4" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0038_Capa-39.png" id="6_y4lqn"]
-[ext_resource type="Texture2D" uid="uid://bamj7hr1guo2g" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0053_Capa-54.png" id="7_wf7jv"]
-[ext_resource type="Texture2D" uid="uid://jxvqdtwhxx2s" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0039_Capa-40.png" id="8_lbjxv"]
-[ext_resource type="Texture2D" uid="uid://cu7gsdgo3cgxu" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0048_Capa-49.png" id="9_np3xf"]
-[ext_resource type="Texture2D" uid="uid://dk7ke7bm2dqwe" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0047_Capa-48.png" id="10_0iwyf"]
-[ext_resource type="Texture2D" uid="uid://biejfybdx40oe" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0049_Capa-50.png" id="11_c58b4"]
-[ext_resource type="Texture2D" uid="uid://fjgubijevpjk" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0082_Capa-83.png" id="14_gd61c"]
-[ext_resource type="Texture2D" uid="uid://t2xojtroulec" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0030_Capa-31.png" id="16_igy0i"]
-[ext_resource type="Texture2D" uid="uid://bh8wkefn40kdi" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0084_Capa-85.png" id="16_qbv70"]
-[ext_resource type="Texture2D" uid="uid://bl7qggkat4c5" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0085_Capa-86.png" id="17_5ytme"]
-[ext_resource type="Texture2D" uid="uid://4myld4t4pa2o" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0031_Capa-32.png" id="17_rcwxx"]
-[ext_resource type="Texture2D" uid="uid://rju3qt0fp2t5" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0032_Capa-33.png" id="18_3y8jo"]
-[ext_resource type="Texture2D" uid="uid://dt2jrj47j5w7w" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0086_Capa-87.png" id="18_prwbo"]
-[ext_resource type="Texture2D" uid="uid://c3n74o2q57kam" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0087_Capa-88.png" id="19_alf01"]
-[ext_resource type="Texture2D" uid="uid://b6kx8it73a2es" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0034_Capa-35.png" id="19_gdkw2"]
-[ext_resource type="Texture2D" uid="uid://kftep08vnjv3" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0088_Capa-89.png" id="20_08etq"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0038_Capa-39.png" id="6_y4lqn"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0053_Capa-54.png" id="7_wf7jv"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0039_Capa-40.png" id="8_lbjxv"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0048_Capa-49.png" id="9_np3xf"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0047_Capa-48.png" id="10_0iwyf"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0049_Capa-50.png" id="11_c58b4"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0082_Capa-83.png" id="14_gd61c"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0030_Capa-31.png" id="16_igy0i"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0084_Capa-85.png" id="16_qbv70"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0085_Capa-86.png" id="17_5ytme"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0031_Capa-32.png" id="17_rcwxx"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0032_Capa-33.png" id="18_3y8jo"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0086_Capa-87.png" id="18_prwbo"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0087_Capa-88.png" id="19_alf01"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Road/Zombie-Tileset---_0034_Capa-35.png" id="19_gdkw2"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0088_Capa-89.png" id="20_08etq"]
 [ext_resource type="Script" uid="uid://dwtwlvf7lvfjm" path="res://scripts/spawner.gd" id="21_e6vnd"]
 [ext_resource type="PackedScene" uid="uid://cgc30y24d7sa6" path="res://scenes/hud.tscn" id="21_g6hv0"]
 [ext_resource type="PackedScene" uid="uid://bl0bntis1e06j" path="res://scenes/inimigo.tscn" id="22_2jrhv"]
-[ext_resource type="Texture2D" uid="uid://bqrbud2cdxrgs" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0090_Capa-91.png" id="22_18uye"]
-[ext_resource type="Texture2D" uid="uid://icdasn2tbheh" path="res://assets/Ambientação Tileset/Organized separated sprites/Scarecrow/Zombie-Tileset---_0124_Capa-125.png" id="23_fs0l0"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Modular Bushes/Zombie-Tileset---_0090_Capa-91.png" id="22_18uye"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Scarecrow/Zombie-Tileset---_0124_Capa-125.png" id="23_fs0l0"]
 [ext_resource type="Texture2D" uid="uid://cfx3ls8kqvht5" path="res://assets/Ambientação Tileset/Organized separated sprites/Gas Station/Zombie-Tileset---_0225_Capa-226.png" id="23_g6hv0"]
 [ext_resource type="Script" uid="uid://cavqaa8n4ahx5" path="res://scripts/ciclo_dia_noite.gd" id="24_y4lqn"]
-[ext_resource type="Texture2D" uid="uid://ew5p40pbew4a" path="res://assets/Ambientação Tileset/Organized separated sprites/Scarecrow/Zombie-Tileset---_0125_Capa-126.png" id="25_3r5yn"]
+[ext_resource type="Texture2D" path="res://assets/Ambientação Tileset/Organized separated sprites/Scarecrow/Zombie-Tileset---_0125_Capa-126.png" id="25_3r5yn"]
 [ext_resource type="Texture2D" uid="uid://b8mncay5ylymh" path="res://assets/Ambientação Tileset/Organized separated sprites/Drivable Car with 8 Directions/Zombie-Tileset---_0168_Capa-169.png" id="25_wf7jv"]
 [ext_resource type="Texture2D" uid="uid://hw7invya7xwl" path="res://assets/Ambientação Tileset/Organized separated sprites/Drivable Car with 8 Directions/Zombie-Tileset---_0169_Capa-170.png" id="26_lbjxv"]
 [ext_resource type="Script" uid="uid://csvbib2178ffh" path="res://scripts/spawner_kits.gd" id="38_nudmr"]
 [ext_resource type="PackedScene" uid="uid://br5g7tcvauivd" path="res://scenes/kitmedico.tscn" id="39_gd61c"]
 [ext_resource type="PackedScene" uid="uid://b3j2f72ny3fjj" path="res://scenes/menu_pause.tscn" id="40_gd61c"]
+[ext_resource type="Texture2D" uid="uid://p8iapb1y0yxl" path="res://assets/Ambientação Tileset/Organized separated sprites/Broken Cars and Tires/Zombie-Tileset---_0182_Capa-183.png" id="41_skmsv"]
+[ext_resource type="Texture2D" uid="uid://brgtvldc8mu2b" path="res://assets/Ambientação Tileset/Organized separated sprites/Broken Cars and Tires/Zombie-Tileset---_0189_Capa-190.png" id="42_18uye"]
+[ext_resource type="Texture2D" uid="uid://jdxhcot3xw24" path="res://assets/Ambientação Tileset/Organized separated sprites/Broken Cars and Tires/Zombie-Tileset---_0186_Capa-187.png" id="43_fs0l0"]
+[ext_resource type="Texture2D" uid="uid://bto761naekvxf" path="res://assets/Ambientação Tileset/Organized separated sprites/Tractor/Zombie-Tileset---_0172_Capa-173.png" id="44_3r5yn"]
+[ext_resource type="Texture2D" uid="uid://d1kyllsj6wgkq" path="res://assets/Ambientação Tileset/Organized separated sprites/Tractor/Zombie-Tileset---_0173_Capa-174.png" id="45_rp5jm"]
+[ext_resource type="Texture2D" uid="uid://wuoo1wmxmf4q" path="res://assets/Ambientação Tileset/Organized separated sprites/Tractor/Zombie-Tileset---_0174_Capa-175.png" id="46_y58qi"]
+[ext_resource type="Texture2D" uid="uid://b7d0y61jqp5d4" path="res://assets/Ambientação Tileset/Organized separated sprites/Tractor/Zombie-Tileset---_0175_Capa-176.png" id="47_m8tsl"]
+[ext_resource type="Texture2D" uid="uid://b2fgfjn0gi6tx" path="res://assets/Ambientação Tileset/Organized separated sprites/Urban Assets/Zombie-Tileset---_0151_Capa-152.png" id="48_18uye"]
+[ext_resource type="Texture2D" uid="uid://c7gey5uwwjkk" path="res://assets/Ambientação Tileset/Organized separated sprites/Urban Assets/Zombie-Tileset---_0157_Capa-158.png" id="49_fs0l0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rp5jm"]
 texture = ExtResource("1_nudmr")
@@ -188,7 +197,7 @@ sources/29 = SubResource("TileSetAtlasSource_yjvwo")
 sources/30 = SubResource("TileSetAtlasSource_o3aua")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lbjxv"]
-size = Vector2(17, 31)
+size = Vector2(13.361481, 16.073177)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_np3xf"]
 size = Vector2(106, 67)
@@ -202,6 +211,7 @@ tile_map_data = PackedByteArray("AAABAAMAAQAAAAAAAAACAAMAAQAAAAAAAAADAAMAAQAAAAA
 tile_set = SubResource("TileSet_w7nu4")
 
 [node name="Jogador" parent="." unique_id=84782497 instance=ExtResource("6_06eai")]
+position = Vector2(26, 43)
 
 [node name="HUD" parent="Jogador" unique_id=189580185 instance=ExtResource("21_g6hv0")]
 
@@ -290,3 +300,87 @@ shape = SubResource("WorldBoundaryShape2D_gd61c")
 position = Vector2(480, 0)
 rotation = -1.5707964
 shape = SubResource("WorldBoundaryShape2D_gd61c")
+
+[node name="Carro4" type="StaticBody2D" parent="." unique_id=1822120248]
+position = Vector2(-143, -42)
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro4" unique_id=221543170]
+texture = ExtResource("41_skmsv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro4" unique_id=956112109]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_lbjxv")
+
+[node name="Carro5" type="StaticBody2D" parent="." unique_id=1859757348]
+position = Vector2(-295, 26)
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro5" unique_id=1636482842]
+rotation = -0.84651154
+texture = ExtResource("42_18uye")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro5" unique_id=555541962]
+rotation = -2.3391287
+shape = SubResource("RectangleShape2D_lbjxv")
+
+[node name="Carro6" type="StaticBody2D" parent="." unique_id=466369328]
+position = Vector2(-403, 175)
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro6" unique_id=1600274237]
+rotation = 0.82523817
+texture = ExtResource("43_fs0l0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro6" unique_id=1469844813]
+rotation = -2.3391287
+shape = SubResource("RectangleShape2D_lbjxv")
+
+[node name="Carro7" type="StaticBody2D" parent="." unique_id=578447506]
+position = Vector2(-402, -230)
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro7" unique_id=2063964498]
+rotation = 0.82523817
+texture = ExtResource("43_fs0l0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro7" unique_id=262119598]
+rotation = -2.3391287
+shape = SubResource("RectangleShape2D_lbjxv")
+
+[node name="ZombieTileset0172Capa173" type="Sprite2D" parent="." unique_id=16998693]
+position = Vector2(-356, 242)
+texture = ExtResource("44_3r5yn")
+
+[node name="ZombieTileset0173Capa174" type="Sprite2D" parent="." unique_id=663655823]
+position = Vector2(-357, 255)
+texture = ExtResource("45_rp5jm")
+
+[node name="ZombieTileset0174Capa175" type="Sprite2D" parent="." unique_id=794086831]
+position = Vector2(-342, 242)
+texture = ExtResource("46_y58qi")
+
+[node name="ZombieTileset0175Capa176" type="Sprite2D" parent="." unique_id=962595980]
+position = Vector2(-342, 255)
+texture = ExtResource("47_m8tsl")
+
+[node name="Carro8" type="StaticBody2D" parent="." unique_id=1192632537]
+position = Vector2(-30, 104)
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro8" unique_id=941816192]
+position = Vector2(22, 3)
+texture = ExtResource("48_18uye")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro8" unique_id=274795971]
+position = Vector2(22.07505, 2.3159637)
+rotation = -1.5262611
+shape = SubResource("RectangleShape2D_lbjxv")
+
+[node name="Carro9" type="StaticBody2D" parent="." unique_id=77761061]
+position = Vector2(-52, 24.999992)
+rotation = -0.026626013
+
+[node name="Sprite2D" type="Sprite2D" parent="Carro9" unique_id=1800618189]
+position = Vector2(22, 3)
+texture = ExtResource("49_fs0l0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Carro9" unique_id=1176335624]
+position = Vector2(22.07505, 2.3159637)
+rotation = -1.5262611
+shape = SubResource("RectangleShape2D_lbjxv")
