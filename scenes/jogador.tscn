@@ -567,7 +567,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jl1eh"]
-size = Vector2(47, 48)
+size = Vector2(56, 53)
 
 [sub_resource type="Gradient" id="Gradient_jl1eh"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -607,7 +607,7 @@ speed_scale = 2.0
 [node name="AreaAtaque" type="Area2D" parent="." unique_id=708028968]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=115355966]
-position = Vector2(2.5, 3)
+position = Vector2(2, 2.5)
 shape = SubResource("RectangleShape2D_jl1eh")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=726955565]
