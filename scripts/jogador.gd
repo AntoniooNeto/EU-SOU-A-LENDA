@@ -30,7 +30,7 @@ func receber_dano(valor: int) -> void:
 	vida = clamp(vida, 0, vida_maxima)
 	vida_alterada.emit(vida, vida_maxima)
 	if vida <= 0:
-		get_tree().reload_current_scene()
+		get_tree().change_scene_to_file("res://scenes/tela_inicial.tscn")
 
 func movimento() -> void:
 	if atacando:
